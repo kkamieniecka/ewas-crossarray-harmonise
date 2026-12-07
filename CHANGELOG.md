@@ -4,6 +4,36 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [semantic versioning](https://semver.org/).
 
+## External validation on samples measured on both arrays, and the dataset search behind the cohort choice
+
+- `bin/09_crossplatform_validation.py`, `results/GSE154566/`,
+  `docs/external-validation-GSE154566.md`: the contrast GSE237561 cannot
+  provide. In GSE154566, 233 individuals have the identical age-18 blood sample
+  assayed on both the 450K and the EPIC array, on 318,576 shared probes.
+  Against unrelated individuals a sample matches itself across the platform
+  change 233/233 at every panel size from 1,000 probes upward (AUC 0.998 at
+  50,000); every failure is a confusion with a monozygotic co-twin, where
+  discrimination stays near chance. EPIC reads 0.0333 beta below 450K on the
+  same DNA, 37.5% of probes differ by more than 0.05 beta, and per-probe
+  agreement tracks between-individual variability (median r 0.086 below SD 0.02,
+  0.857 above SD 0.05).
+- The same run calibrates `cross_array_r` from stage 06. Reproducing the
+  GSE237561 design — two genetically independent groups of 26 and 12, one per
+  platform — the correlation between independently fitted effect vectors is
+  0.934 across platforms against 0.985 within one platform for the largest 1% of
+  effects, but 0.060 across platforms against 0.040 within one platform for the
+  lower 90%. At the effect sizes this pipeline operates on, a low
+  `cross_array_r` is sampling noise, not platform incompatibility.
+- `bin/08_dataset_search.py`, `results/dataset_search/`,
+  `docs/dataset-search.md`: six GEO queries, 333 unique records, 59 human
+  methylation series screened, and a recorded eligibility decision for every
+  candidate. GSE237561 is the only public dataset meeting all primary criteria;
+  GSE142512 was assessed and rejected because none of its 174 subjects is
+  assayed on both platforms.
+- Known limitation of this validation: the matched samples are age-18 blood from
+  a twin cohort, family structure is handled by splitting rather than modelled,
+  and the calibration exposure is sex rather than a treatment effect.
+
 ## Matrix rebuilt from the IDATs, bumphunter across three gap values, Figure 1 matched to Table 1
 
 - The harmonised matrix was regenerated from the GEO IDATs with the recorded

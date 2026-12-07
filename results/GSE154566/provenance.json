@@ -1,0 +1,26 @@
+{
+ "script": "09_crossplatform_validation.py",
+ "date": "2026-12-07",
+ "seed": 7,
+ "accession": "GSE154566",
+ "n_individuals": 233,
+ "n_probes": 318576,
+ "n_families": 117,
+ "n_mz_pairs": 116,
+ "exposure": "sex",
+ "panel_sizes": [
+  1000,
+  5000,
+  20000,
+  50000,
+  100000
+ ],
+ "n_splits": {
+  "half_cohort": 30,
+  "sized": 100
+ },
+ "median_platform_bias_epic_minus_450k": -0.03327053040266037,
+ "median_abs_difference": 0.03933637961745262,
+ "pct_probes_abs_diff_gt_0_05": 37.544259454572845,
+ "median_probe_r": 0.18955151736736298
+}

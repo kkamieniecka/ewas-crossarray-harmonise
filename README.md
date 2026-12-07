@@ -36,6 +36,8 @@ measured rather than asserted.
 | [`docs/equivalence-4000-probes.md`](docs/equivalence-4000-probes.md) | the R and Python cores compared on the seeded fixture, and what that does and does not establish |
 | [`docs/regenerating-harmonised-matrix.md`](docs/regenerating-harmonised-matrix.md) | rebuilding `harmonised.rds` from the IDATs: recorded parameters, requirements, measured timings |
 | [`docs/rebuild-and-maxgap.md`](docs/rebuild-and-maxgap.md) | the rebuild as performed and verified, and bumphunter at maxGap 300, 500 and 1000 with 95% intervals |
+| [`docs/dataset-search.md`](docs/dataset-search.md) | the structured GEO search behind the choice of dataset: six queries, 333 records, and the eligibility decision for every candidate |
+| [`docs/external-validation-GSE154566.md`](docs/external-validation-GSE154566.md) | cross-array agreement measured directly on 233 individuals assayed on **both** arrays, and the calibration of the indirect `cross_array_r` statistic against it |
 | [`CHANGELOG.md`](CHANGELOG.md) | version history and known limitations |
 
 ## The design constraint that drives everything

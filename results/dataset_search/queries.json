@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-07",
+ "queries": {
+  "clozapine AND methylation": "clozapine AND (methylation[All Fields] OR methylome[All Fields])",
+  "antipsychotic AND methylation": "antipsychotic* AND (methylation[All Fields] OR methylome[All Fields])",
+  "schizophrenia AND methylation AND longitudinal": "schizophrenia AND methylation[All Fields] AND (longitudinal[All Fields] OR repeated[All Fields] OR \"time point\"[All Fields])",
+  "treatment-resistant AND methylation": "(\"treatment resistant schizophrenia\"[All Fields] OR \"treatment-resistant\"[All Fields]) AND methylation[All Fields]",
+  "schizophrenia blood methylation (human)": "schizophrenia AND methylation[All Fields] AND blood[All Fields] AND \"Homo sapiens\"[Organism]",
+  "450K and EPIC matched or concordance": "(HumanMethylation450[All Fields] OR 450K[All Fields]) AND (MethylationEPIC[All Fields] OR EPIC[All Fields]) AND (matched[All Fields] OR concordance[All Fields] OR comparison[All Fields])"
+ },
+ "counts": {
+  "clozapine AND methylation": 101,
+  "antipsychotic AND methylation": 5,
+  "schizophrenia AND methylation AND longitudinal": 4,
+  "treatment-resistant AND methylation": 8,
+  "schizophrenia blood methylation (human)": 192,
+  "450K and EPIC matched or concordance": 28
+ },
+ "unique_records": 333,
+ "human_methylation_series": 59
+}
