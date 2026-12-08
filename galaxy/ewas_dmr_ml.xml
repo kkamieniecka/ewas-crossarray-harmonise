@@ -3,14 +3,15 @@
     <macros>
         <import>macros.xml</import>
     </macros>
-    <expand macro="requirements_r_ml"/>
+    <expand macro="requirements_crossarray"/>
     <command detect_errors="exit_code"><![CDATA[
 mkdir -p in out &&
 ln -s '$mval' in/mval.f64 &&
 ln -s '$dims' in/mval_dims.json &&
 ln -s '$pheno' in/pheno_used.csv &&
 ln -s '$anno' in/probe_annotation.csv &&
-Rscript '$__tool_directory__/../bin/04_dmr_ml.R'
+Rscript '$__tool_directory__/crossarrayewas_stage.R'
+    --stage regions
     --in-dir in
     --out-dir out
     --exposure '$design.exposure'

@@ -4,6 +4,28 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [semantic versioning](https://semver.org/).
 
+## Galaxy tools run the released Bioconductor package
+
+- `crossarrayEWAS` 1.0.0 is in Bioconductor 3.24 (DOI
+  10.18129/B9.bioc.crossarrayEWAS). The region and block tools now declare
+  `bioconductor-crossarrayewas` as their only analytical requirement and run
+  it through `galaxy/crossarrayewas_stage.R`, which calls the package's public
+  entry points `ewas_regions()` and `ewas_blocks()` instead of sourcing
+  `bin/ewasml.R`. Tool inputs, parameters and output filenames are unchanged.
+- `conda/bioconda-recipe/bioconductor-crossarrayewas/`: the bioconda recipe,
+  in the layout bioconda uses for Bioconductor packages, with the released
+  tarball's sha256 and the Bioconductor 3.24 dependency pins.
+- `docs/galaxy-package-dependency.md`: what changed, and the two things that
+  block it. Bioconda has no recipe for the package yet, and its Bioconductor
+  stack is still on 3.23 while crossarrayEWAS 1.0.0 is a 3.24 package, so
+  these two tools will not resolve their requirements on a Galaxy instance
+  until the recipe is merged after bioconda's next bulk migration. Both
+  checked against bioconda-recipes rather than assumed.
+- The block tool's legacy fixed-width-collapse reporting option is removed:
+  it was a comparison aid, not part of the block call, and the package's
+  public API does not expose it. The open-sea probe restriction is kept, in
+  the Galaxy entry point, because dropping it would change the analysis.
+
 ## External validation on samples measured on both arrays, and the dataset search behind the cohort choice
 
 - `bin/09_crossplatform_validation.py`, `results/GSE154566/`,

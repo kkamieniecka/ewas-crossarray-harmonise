@@ -1,5 +1,7 @@
 <macros>
-    <token name="@TOOL_VERSION@">0.1.0</token>
+    <token name="@TOOL_VERSION@">0.2.0</token>
+    <!-- the released Bioconductor package the region and block tools run -->
+    <token name="@PKG_VERSION@">1.0.0</token>
     <token name="@PROFILE@">23.0</token>
 
     <xml name="requirements_r">
@@ -14,23 +16,23 @@
         </requirements>
     </xml>
 
-    <!-- Stage 04 (region finder) in R. It needs neither minfi nor bumphunter:
-         the numerical core is banded sparse linear algebra plus limma's
-         variance moderation. limma is a hard requirement here because it is
-         the default moderation method; the mom method needs only Matrix. -->
-    <!-- R 4.5 with limma 3.66: the only pin set of the three tools that
-         resolves on Apple silicon, verified by solving and installing it
-         (bioconductor-limma 3.66.0 has an osx-arm64 build; 3.62.0, which pairs
-         with R 4.4, does not). It is also the floor the crossarrayEWAS package
-         declares, so these two tools can require the package once it is
-         published to a channel Galaxy can resolve. ewas_harmonise cannot
-         follow: bioconductor-minfi needs bioconductor-illuminaio, which has
-         no osx-arm64 build at any version, so that tool stays x86-only. -->
-    <xml name="requirements_r_ml">
+    <!-- The region and block tools run the published package rather than a
+         copy of the numerical core carried in this repository. Conda resolves
+         bioconductor-crossarrayewas and its Bioconductor dependencies, so the
+         pins that used to be listed here (limma, Matrix) come from the
+         package's own DESCRIPTION and cannot drift from it. optparse and
+         jsonlite are here because the Galaxy entry point uses them directly;
+         the package itself only imports jsonlite.
+
+         BLOCKED UNTIL THE RECIPE IS MERGED: bioconda has no
+         bioconductor-crossarrayewas yet, and its Bioconductor packages are
+         still on 3.23 while crossarrayEWAS 1.0.0 is a 3.24 package. The
+         recipe is ready in conda/bioconda-recipe/; until it is merged these
+         two tools will not resolve their requirements on a Galaxy instance.
+         See docs/galaxy-package-dependency.md. -->
+    <xml name="requirements_crossarray">
         <requirements>
-            <requirement type="package" version="4.5">r-base</requirement>
-            <requirement type="package" version="3.66.0">bioconductor-limma</requirement>
-            <requirement type="package" version="1.7_6">r-matrix</requirement>
+            <requirement type="package" version="@PKG_VERSION@">bioconductor-crossarrayewas</requirement>
             <requirement type="package" version="1.8.2">r-optparse</requirement>
             <requirement type="package" version="2.0.0">r-jsonlite</requirement>
         </requirements>
@@ -65,6 +67,7 @@
             <citation type="doi">10.1101/553784</citation>
             <citation type="doi">10.1093/bioinformatics/btu049</citation>
             <citation type="doi">10.1093/nar/gkl1032</citation>
+            <citation type="doi">10.18129/B9.bioc.crossarrayEWAS</citation>
         </citations>
     </xml>
 
