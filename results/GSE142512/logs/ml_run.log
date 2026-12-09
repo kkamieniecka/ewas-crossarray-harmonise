@@ -1,0 +1,14 @@
+[   38.5s] EPIC samples 211, subjects 90, cases 106 controls 105, probes 664614
+[   38.8s] panel 'native EPIC': 664614 probes
+[ 1411.2s]   penalised logistic (L2): AUC subject 0.685 (sample 0.687), permutation p = 0.048
+[ 2196.2s]   random forest: AUC subject 0.530 (sample 0.560), permutation p = 0.286
+[ 2196.5s] panel 'harmonised shared': 331203 probes
+[ 2836.9s]   penalised logistic (L2): AUC subject 0.664 (sample 0.680), permutation p = 0.048
+[ 3332.4s]   random forest: AUC subject 0.580 (sample 0.614), permutation p = 0.190
+            panel  n_probes                   model  auc_sample  auc_subject  null_median  null_q95  p_permutation  n_perm
+      native EPIC    664614 penalised logistic (L2)    0.687332     0.684938     0.469877  0.597802       0.047619      20
+      native EPIC    664614           random forest    0.560332     0.529877     0.447531  0.591605       0.285714      20
+harmonised shared    331203 penalised logistic (L2)    0.680054     0.664198     0.499259  0.610593       0.047619      20
+harmonised shared    331203           random forest    0.613657     0.579753     0.498765  0.633407       0.190476      20
+
+[10500 repeated scikit-learn ConvergenceWarning lines from the lbfgs solver removed; they do not affect the reported AUCs, which are cross-validated out of fold]

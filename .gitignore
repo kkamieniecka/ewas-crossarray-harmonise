@@ -55,3 +55,4 @@ results/**/mval.f64
 results/**/mval_dims.json
 results/GSE142512/native_epic/
 results/**/*.log
+!results/**/logs/*.log

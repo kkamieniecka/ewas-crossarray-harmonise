@@ -1,0 +1,24 @@
+[    1.0s] loaded 325071 autosomal probes x 395 samples
+[    1.0s] 174 subjects, visits/subject min=1 median=2 max=4
+[    1.0s] array split: {'EPIC': 211, '450K': 184}
+[    1.0s] note: 46 subject(s) with a single visit contribute nothing to a within-subject contrast and are carried but not informative
+[    8.6s] probe fit: df=220, median |z|=0.690, max |z|=3.76
+[   16.0s] co-methylation clusters: 42851 clusters covering 245321 probes (75.5%)
+[   16.1s] cross-validating the TV smoothness over held-out subjects
+[   63.8s]   CV lam0=0.05   score=1.27019
+[  114.7s]   CV lam0=0.1    score=1.26998
+[  167.7s]   CV lam0=0.25   score=1.26973
+[  220.1s]   CV lam0=0.5    score=1.26957
+[  274.2s]   CV lam0=1      score=1.26938
+[  339.4s]   CV lam0=2      score=1.26921
+[  403.2s]   CV lam0=4      score=1.269
+[  403.2s] selected lam0=4.0
+[  430.1s] observed regions: 13013; max |z| = 16.78
+[  430.1s] within-subject permutation null, 50 replicates
+[  834.5s]   within permutation 25/50, running max|z| 95th pct = 49.92
+[ 1239.4s]   within permutation 50/50, running max|z| 95th pct = 50.55
+[ 1239.4s] stability selection, 20 subject subsamples
+[ 1494.9s] stability: median=0.70, 10453 regions selected in >=60% of subsamples
+[ 1494.9s] cross-array generalisation
+[ 1501.6s] cross-array region effects: r=0.425, sign concordance=82.3% over 13013 regions
+[ 1501.7s] wrote 13013 regions; 0 at FWER<=0.05
