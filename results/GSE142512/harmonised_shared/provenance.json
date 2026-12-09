@@ -1,0 +1,19 @@
+{
+ "script": "10_prepare_external_matrix.py",
+ "date": "2026-12-08",
+ "accession": "GSE142512",
+ "panel": "shared",
+ "n_probes": 325071,
+ "n_samples": 395,
+ "n_subjects": 174,
+ "platforms": {
+  "EPIC": 211,
+  "450K": 184
+ },
+ "outcome_balance": {
+  "T1D case": 87,
+  "T1D control": 87
+ },
+ "source": "depositor-normalised M-value matrices; harmonised panel = probe intersection, NOT a rerun of stage 01 from IDATs",
+ "annotation": "GPL13534 manifest v1.1, autosomes only"
+}

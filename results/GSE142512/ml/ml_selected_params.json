@@ -1,0 +1,90 @@
+{
+ "native EPIC|penalised logistic (L2)": [
+  {
+   "clf__C": "1.0",
+   "sel__k": "5000"
+  },
+  {
+   "clf__C": "1.0",
+   "sel__k": "5000"
+  },
+  {
+   "clf__C": "1.0",
+   "sel__k": "1000"
+  },
+  {
+   "clf__C": "1.0",
+   "sel__k": "1000"
+  },
+  {
+   "clf__C": "1.0",
+   "sel__k": "1000"
+  }
+ ],
+ "native EPIC|random forest": [
+  {
+   "clf__max_features": "sqrt",
+   "sel__k": "5000"
+  },
+  {
+   "clf__max_features": "sqrt",
+   "sel__k": "1000"
+  },
+  {
+   "clf__max_features": "sqrt",
+   "sel__k": "1000"
+  },
+  {
+   "clf__max_features": "sqrt",
+   "sel__k": "1000"
+  },
+  {
+   "clf__max_features": "sqrt",
+   "sel__k": "5000"
+  }
+ ],
+ "harmonised shared|penalised logistic (L2)": [
+  {
+   "clf__C": "1.0",
+   "sel__k": "1000"
+  },
+  {
+   "clf__C": "1.0",
+   "sel__k": "5000"
+  },
+  {
+   "clf__C": "0.1",
+   "sel__k": "1000"
+  },
+  {
+   "clf__C": "1.0",
+   "sel__k": "1000"
+  },
+  {
+   "clf__C": "1.0",
+   "sel__k": "1000"
+  }
+ ],
+ "harmonised shared|random forest": [
+  {
+   "clf__max_features": "sqrt",
+   "sel__k": "1000"
+  },
+  {
+   "clf__max_features": "sqrt",
+   "sel__k": "1000"
+  },
+  {
+   "clf__max_features": "sqrt",
+   "sel__k": "1000"
+  },
+  {
+   "clf__max_features": "sqrt",
+   "sel__k": "1000"
+  },
+  {
+   "clf__max_features": "sqrt",
+   "sel__k": "1000"
+  }
+ ]
+}

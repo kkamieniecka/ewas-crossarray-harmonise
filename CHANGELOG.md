@@ -4,6 +4,36 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [semantic versioning](https://semver.org/).
 
+## External replication on an independent cohort, and whether harmonisation costs a predictor anything
+
+- `bin/10_prepare_external_matrix.py`, `bin/11_ml_panel_comparison.py`,
+  `results/GSE142512/`, `docs/external-replication-GSE142512.md`: the pipeline
+  run outside the cohort it was built on. GSE142512 (DAISY, type 1 diabetes)
+  contributes 395 blood samples from 174 subjects across both arrays, with a
+  balanced clinical outcome of 87 cases and 87 controls, on a harmonised panel
+  of 325,071 autosomal probes.
+- Cross-array effect agreement replicates: correlation 0.425 with 82.3% sign
+  concordance here against 0.388 and 82.1% in GSE237561. The total-variation
+  penalty again has no interior optimum under subject-held-out cross-validation,
+  so the grid edge is selected in both datasets.
+- What did not replicate is the permutation null. Its 95th percentile of
+  max |z| is 50.55 against an observed 16.78, where GSE237561 gave 5.99, so no
+  region survives family-wise correction despite four times the participants.
+  With a median of two visits per subject the within-subject permutation has few
+  distinct rearrangements available; this is a limitation of the scheme on
+  sparse-visit designs rather than a property of the cohort.
+- Holding 211 EPIC samples from 90 participants fixed and changing only the
+  feature set, harmonisation discards 50.2% of probes and costs 0.021 AUC at
+  participant level (0.685 native, 0.664 harmonised), smaller than the spread of
+  the label-permutation null. Penalised logistic regression beats its null on
+  both panels at the floor available from 20 permutations; a random forest beats
+  nothing on either. The outcome is type 1 diabetes, not treatment response, so
+  this bounds the cost of harmonisation and says nothing about clozapine.
+- Stage 01 could not be rerun from IDATs in this environment, so the depositors'
+  normalised matrices were used and the harmonised panel taken as the
+  platform intersection; `results/GSE142512/*/provenance.json` records this on
+  every output.
+
 ## External validation on samples measured on both arrays, and the dataset search behind the cohort choice
 
 - `bin/09_crossplatform_validation.py`, `results/GSE154566/`,

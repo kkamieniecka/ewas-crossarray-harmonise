@@ -1,0 +1,19 @@
+{
+ "script": "11_ml_panel_comparison.py",
+ "date": "2026-12-09",
+ "accession": "GSE142512",
+ "outcome": "type 1 diabetes case/control",
+ "n_samples": 211,
+ "n_subjects": 90,
+ "cases": 106,
+ "controls": 105,
+ "outer_folds": 5,
+ "inner_folds": 4,
+ "n_perm": 20,
+ "seed": 1,
+ "k_grid": [
+  1000,
+  5000
+ ],
+ "unit_of_replication": "participant"
+}
