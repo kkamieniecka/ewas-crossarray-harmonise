@@ -1,0 +1,10 @@
+comparison,arm_a,arm_b,auc_difference,ci95_low,ci95_high,share_of_bootstraps_a_gt_b,n_boot
+"primary: native minus harmonised (CpG, L2)",native__cpg__l2,harmonised__cpg__l2,0.022716049382716097,-0.01891963789893688,0.06885590661950246,0.8405,2000
+"native minus random half of native (CpG, L2)",native__cpg__l2,native_random_half__cpg__l2,-0.04246913580246914,-0.08906481939633848,0.0015002755731921699,0.0285,2000
+"random half minus harmonised (CpG, L2)",native_random_half__cpg__l2,harmonised__cpg__l2,0.06518518518518523,0.010801803959131589,0.12351126543209864,0.992,2000
+"native minus harmonised (CpG, elastic net)",native__cpg__enet,harmonised__cpg__enet,0.012345679012345734,-0.030762896825396825,0.05823877120857377,0.7055,2000
+"native minus harmonised (clusters, L2)",native__cluster__l2,harmonised__cluster__l2,-0.041481481481481564,-0.09358626054297163,0.009561741363211867,0.0575,2000
+"native minus harmonised (CpG, random forest)",native__cpg__rf,harmonised__cpg__rf,0.05432098765432103,0.00841126199595606,0.10025187384316529,0.9905,2000
+native CpG L2 minus covariates only,native__cpg__l2,covariates_only,0.12296296296296294,-0.06903358710255264,0.3111520092226612,0.8935,2000
+harmonised CpG L2 minus covariates only,harmonised__cpg__l2,covariates_only,0.10024691358024684,-0.09718684210526318,0.2885540758287311,0.846,2000
+"clusters minus single CpGs (native, L2)",native__cluster__l2,native__cpg__l2,-0.011851851851851891,-0.050002480158730205,0.026730472019108033,0.289,2000

@@ -1,0 +1,11 @@
+arm,n_probes,kuncheva_top1000
+native__cpg__l2,650965,0.23141932104036372
+harmonised__cpg__l2,323894,0.25601299231326685
+native_random_half__cpg__l2,323894,0.26537523090136905
+native__cpg__enet,650965,0.23141932104036372
+harmonised__cpg__enet,323894,0.25601299231326685
+native__cluster__l2,650965,
+harmonised__cluster__l2,323894,
+native__cpg__rf,650965,0.23141932104036372
+harmonised__cpg__rf,323894,0.25601299231326685
+covariates_only,0,

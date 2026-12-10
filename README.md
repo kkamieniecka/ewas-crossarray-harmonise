@@ -39,6 +39,7 @@ measured rather than asserted.
 | [`docs/dataset-search.md`](docs/dataset-search.md) | the structured GEO search behind the choice of dataset: six queries, 333 records, and the eligibility decision for every candidate |
 | [`docs/external-validation-GSE154566.md`](docs/external-validation-GSE154566.md) | cross-array agreement measured directly on 233 individuals assayed on **both** arrays, and the calibration of the indirect `cross_array_r` statistic against it |
 | [`docs/external-replication-GSE142512.md`](docs/external-replication-GSE142512.md) | the pipeline run on an independent cohort: what replicated, what did not, and whether harmonisation costs a predictor anything |
+| [`docs/ml-strengthened-GSE142512.md`](docs/ml-strengthened-GSE142512.md) | the predictor comparison with confounders removed in-fold, participant-level selection, five repeats, bootstrap intervals and 100 permutations: what harmonisation costs, with an interval |
 | [`CHANGELOG.md`](CHANGELOG.md) | version history and known limitations |
 
 ## The design constraint that drives everything

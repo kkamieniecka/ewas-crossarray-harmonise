@@ -43,14 +43,25 @@ against `results/GSE237561/method_comparison.csv`, `lambda_cv.csv`.
 | Exposure | days on clozapine per 100 days | age per year |
 | Regions called | 207 | 13,013 |
 | Regions at FWER 0.05 | 0 | 0 |
-| Cross-array effect correlation | 0.388 | 0.425 |
-| Sign concordance | 82.1% | 82.3% |
+| Cross-array effect correlation (stage-04 estimator, each dataset's `dmr_ml.csv`) | 0.191 | 0.425 |
+| Sign concordance (same estimator) | 64.7% | 82.3% |
 | Penalty cross-validation | monotone, no interior optimum | monotone, no interior optimum |
 | Permutation null, 95th pct max abs z | 5.99 | 50.55 |
 
-**Cross-array agreement replicates.** 0.388 against 0.425, sign concordance
-82.1% against 82.3%. This is the property a harmonisation pipeline exists to
-demonstrate and it now holds outside the cohort it was built on.
+**Cross-array agreement is positive in both cohorts, and stronger in the larger
+one.** Computed with one estimator from each dataset's `dmr_ml.csv`
+(`effect_450K` against `effect_EPIC` over all called regions): r = 0.191 with
+64.7% sign concordance over 207 regions in GSE237561, and r = 0.425 with 82.3%
+over 13,013 regions here. A larger cohort estimates each region more precisely,
+which the GSE154566 calibration predicts. This is not one value reproduced.
+
+*Correction.* An earlier version of this table paired 0.388 / 82.1% for
+GSE237561 with 0.425 / 82.3% here. Those are two different estimators: 0.388 is
+stage 06, which re-estimates both arrays from a shared per-probe fit so that
+competing callers differ only in which units they select (the figure the thesis
+reports); 0.425 is stage 04. Stage 06 could not be run on GSE142512 because it
+needs the block stage and the legacy baseline, neither of which was computed
+here. The like-for-like comparison is stage 04 in both, above.
 
 **The penalty still has no interior optimum.** The cross-validation score falls
 monotonically in both datasets, so the grid edge is selected in both. The curve
@@ -67,6 +78,13 @@ ones it has produce extreme contrasts. This is a limitation of the permutation
 scheme on designs with few visits per person, not a property of the cohort.
 
 ## 3. Does harmonisation cost predictive signal?
+
+> **Superseded as the primary analysis by
+> [`ml-strengthened-GSE142512.md`](ml-strengthened-GSE142512.md)** (stage 12:
+> confounders removed in-fold, participant-level selection, identical probe QC,
+> five repeats, bootstrap intervals, 100 permutations). The stage-11 numbers
+> below reproduce exactly and are kept as the original analysis. Stage 12 puts
+> the cost at +0.023 AUC (95% CI −0.019 to +0.069).
 
 `results/GSE142512/ml/ml_panel_comparison.csv`. The 211 EPIC samples from 90
 participants are held fixed and the classifier trained twice, on the full

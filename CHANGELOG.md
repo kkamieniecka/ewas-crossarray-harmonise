@@ -4,6 +4,31 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [semantic versioning](https://semver.org/).
 
+## Feature extraction and selection made defensible
+
+- `bin/12_prepare_ml_inputs.py`, `bin/12_cell_fractions.R`,
+  `bin/12_ml_strengthened.py`, `bin/12_run_all.sh`,
+  `bin/13_summarise_ml_strengthened.py`, `results/GSE142512/ml_strengthened/`,
+  `docs/ml-strengthened-GSE142512.md`: the stage-11 predictor comparison
+  rebuilt so its features can be defended. Probe QC is identical on both panels
+  (autosomal CpGs, gap-hunting filter); age, sex and six EpiDISH blood-cell
+  fractions are regressed out inside each training fold; probes are ranked per
+  participant with a moderated t; co-methylation cluster means are added as a
+  feature set; five repeats of nested grouped CV; participant-bootstrap
+  intervals; 100-permutation nulls for the primary arms; Kuncheva stability.
+- Results: participant AUC 0.675 native (0.555–0.784) and 0.652 harmonised
+  (0.529–0.764), both p = 0.040 against 100 permutations; age, sex and cells
+  alone 0.552 (p = 0.17). Harmonisation costs +0.023 AUC (−0.019 to +0.069).
+  A random half of the native panel reached 0.718, and 9 of the 11 probes
+  selected in every fold are EPIC-only: EPIC-only content may carry signal.
+  Feature stability is low (Kuncheva 0.23–0.27).
+- `fast_null` computes the permutation null with each label-free training set
+  processed once; checked identical to the full nested loop.
+- Stage 11 is unchanged and reproduces exactly (0.6849 / 0.6642).
+- Correction to the external-replication entry below: cross-array agreement is
+  now compared with one estimator in both cohorts (0.191 vs 0.425), and
+  `fig_external_replication.png` panel a is replaced accordingly.
+
 ## External replication on an independent cohort, and whether harmonisation costs a predictor anything
 
 - `bin/10_prepare_external_matrix.py`, `bin/11_ml_panel_comparison.py`,
@@ -12,8 +37,11 @@ All notable changes to this project are documented here. The format follows
   contributes 395 blood samples from 174 subjects across both arrays, with a
   balanced clinical outcome of 87 cases and 87 controls, on a harmonised panel
   of 325,071 autosomal probes.
-- Cross-array effect agreement replicates: correlation 0.425 with 82.3% sign
-  concordance here against 0.388 and 82.1% in GSE237561. The total-variation
+- Cross-array effect agreement is positive in both cohorts and stronger in the
+  larger one: correlation 0.425 with 82.3% sign concordance here against 0.191
+  and 64.7% in GSE237561, both from the stage-04 estimator. (Corrected: an
+  earlier entry paired 0.425 with the stage-06 value 0.388, a different
+  estimator.) The total-variation
   penalty again has no interior optimum under subject-held-out cross-validation,
   so the grid edge is selected in both datasets.
 - What did not replicate is the permutation null. Its 95th percentile of

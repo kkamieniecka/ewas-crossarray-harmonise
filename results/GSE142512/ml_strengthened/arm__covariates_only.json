@@ -1,0 +1,35 @@
+{
+ "arm": "covariates_only",
+ "panel": "covariates",
+ "features": "age+sex+cells",
+ "model": "l2",
+ "n_probes": 323894,
+ "n_participants": 90,
+ "auc_repeats": [
+  0.5293827160493827,
+  0.5506172839506173,
+  0.5920987654320987,
+  0.5362962962962963,
+  0.5333333333333333
+ ],
+ "auc_mean": 0.5483456790123457,
+ "auc_sd": 0.02573735063681116,
+ "auc_repeat_averaged": 0.5520987654320988,
+ "n_perm": 100,
+ "null_median": 0.47358024691358025,
+ "null_q95": 0.617111111111111,
+ "p_permutation": 0.21782178217821782,
+ "kuncheva_top1000": NaN,
+ "chosen": [
+  [],
+  [],
+  [],
+  [],
+  []
+ ],
+ "convergence": {
+  "n_fits": 500,
+  "not_converged": 0
+ },
+ "seconds": 3
+}

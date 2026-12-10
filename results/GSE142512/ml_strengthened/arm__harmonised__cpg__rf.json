@@ -1,0 +1,140 @@
+{
+ "arm": "harmonised|cpg|rf",
+ "panel": "harmonised",
+ "features": "cpg",
+ "model": "rf",
+ "n_probes": 323894,
+ "n_participants": 90,
+ "auc_repeats": [
+  0.44,
+  0.6009876543209877,
+  0.5071604938271604,
+  0.6024691358024692,
+  0.5397530864197531
+ ],
+ "auc_mean": 0.5380740740740741,
+ "auc_sd": 0.06834075483581326,
+ "auc_repeat_averaged": 0.5407407407407407,
+ "n_perm": 0,
+ "null_median": NaN,
+ "null_q95": NaN,
+ "p_permutation": NaN,
+ "kuncheva_top1000": 0.25601299231326685,
+ "chosen": [
+  [
+   {
+    "k": 1000,
+    "C": null
+   },
+   {
+    "k": 100,
+    "C": null
+   },
+   {
+    "k": 5000,
+    "C": null
+   },
+   {
+    "k": 500,
+    "C": null
+   },
+   {
+    "k": 100,
+    "C": null
+   }
+  ],
+  [
+   {
+    "k": 500,
+    "C": null
+   },
+   {
+    "k": 5000,
+    "C": null
+   },
+   {
+    "k": 100,
+    "C": null
+   },
+   {
+    "k": 500,
+    "C": null
+   },
+   {
+    "k": 5000,
+    "C": null
+   }
+  ],
+  [
+   {
+    "k": 500,
+    "C": null
+   },
+   {
+    "k": 500,
+    "C": null
+   },
+   {
+    "k": 500,
+    "C": null
+   },
+   {
+    "k": 5000,
+    "C": null
+   },
+   {
+    "k": 100,
+    "C": null
+   }
+  ],
+  [
+   {
+    "k": 500,
+    "C": null
+   },
+   {
+    "k": 500,
+    "C": null
+   },
+   {
+    "k": 1000,
+    "C": null
+   },
+   {
+    "k": 500,
+    "C": null
+   },
+   {
+    "k": 500,
+    "C": null
+   }
+  ],
+  [
+   {
+    "k": 100,
+    "C": null
+   },
+   {
+    "k": 100,
+    "C": null
+   },
+   {
+    "k": 5000,
+    "C": null
+   },
+   {
+    "k": 500,
+    "C": null
+   },
+   {
+    "k": 5000,
+    "C": null
+   }
+  ]
+ ],
+ "convergence": {
+  "n_fits": 425,
+  "not_converged": 0
+ },
+ "seconds": 554
+}
