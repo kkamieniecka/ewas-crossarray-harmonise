@@ -1,0 +1,21 @@
+[     1s] exposure__cells__cpg__l2: 126 samples, 38 participants, 344098 probes
+[    33s]   repeat 1: 0.635
+[    62s]   repeat 2: 0.753
+[    91s]   repeat 3: 0.659
+[   122s]   repeat 4: 0.741
+[   152s]   repeat 5: 0.682
+{"arm": "exposure__cells__cpg__l2", "target": "exposure", "adjust": "cells", "features": "cpg", "model": "l2", "n_probes": 344098, "n_samples": 126, "n_participants": 38, "metric": "within-person AUC", "score_mean": 0.6941176470588235, "score_sd": 0.051281164041654996, "score_repeat_averaged": 0.7176470588235294, "ci95_low": 0.5888725490196078, "ci95_high": 0.8333333333333334, "n_perm": 100, "null_median": 0.5058823529411764, "null_q95": 0.611764705882353, "p_repeat1": 0.0297029702970297, "p_repeat_mean_conservative": 0.009900990099009901, "kuncheva_top1000": 0.23335534988059778, "convergence": {"n_fits": 25725, "not_converged": 0}, "seconds": 1982, "date": "2026-12-10"}
+[     1s] exposure__cells__cluster__l2: 126 samples, 38 participants, 344098 probes
+[    28s]   repeat 1: 0.753
+[    54s]   repeat 2: 0.718
+[    87s]   repeat 3: 0.647
+[   117s]   repeat 4: 0.659
+[   148s]   repeat 5: 0.694
+{"arm": "exposure__cells__cluster__l2", "target": "exposure", "adjust": "cells", "features": "cluster", "model": "l2", "n_probes": 344098, "n_samples": 126, "n_participants": 38, "metric": "within-person AUC", "score_mean": 0.6941176470588235, "score_sd": 0.043226289578526665, "score_repeat_averaged": 0.7176470588235294, "ci95_low": 0.6, "ci95_high": 0.8261014492753622, "n_perm": 20, "null_median": 0.4647058823529412, "null_q95": 0.5770588235294117, "p_repeat1": 0.047619047619047616, "p_repeat_mean_conservative": 0.047619047619047616, "kuncheva_top1000": NaN, "convergence": {"n_fits": 6125, "not_converged": 0}, "seconds": 310, "date": "2026-12-10"}
+[     1s] exposure__cells__cpg__enet: 126 samples, 38 participants, 344098 probes
+[    98s]   repeat 1: 0.659
+[   194s]   repeat 2: 0.635
+[   291s]   repeat 3: 0.635
+[   392s]   repeat 4: 0.671
+[   501s]   repeat 5: 0.694
+{"arm": "exposure__cells__cpg__enet", "target": "exposure", "adjust": "cells", "features": "cpg", "model": "enet", "n_probes": 344098, "n_samples": 126, "n_participants": 38, "metric": "within-person AUC", "score_mean": 0.6588235294117647, "score_sd": 0.02495670992423109, "score_repeat_averaged": 0.7647058823529411, "ci95_low": 0.6404382022471911, "ci95_high": 0.875, "n_perm": 20, "null_median": 0.4911764705882353, "null_q95": 0.6011764705882353, "p_repeat1": 0.047619047619047616, "p_repeat_mean_conservative": 0.047619047619047616, "kuncheva_top1000": 0.23335534988059778, "convergence": {"n_fits": 6125, "not_converged": 0}, "seconds": 2302, "date": "2026-12-10"}

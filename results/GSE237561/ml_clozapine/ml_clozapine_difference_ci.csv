@@ -1,0 +1,9 @@
+comparison,arm_a,arm_b,difference,ci95_low,ci95_high,share_of_bootstraps_a_gt_b,n_boot
+methylation (cells adjusted) minus cells and smoking only,exposure__cells__cpg__l2,exposure__covariates__covariates__l2,0.11764705882352944,-0.09212821297429616,0.32223118279569885,0.845,2000
+methylation (unadjusted) minus cells and smoking only,exposure__none__cpg__l2,exposure__covariates__covariates__l2,0.14117647058823535,-0.022478294177732328,0.29731167337550307,0.9525,2000
+unadjusted minus cells adjusted,exposure__none__cpg__l2,exposure__cells__cpg__l2,0.02352941176470591,-0.12091269841269843,0.16049382716049376,0.6245,2000
+CpG clusters minus single CpGs,exposure__cells__cluster__l2,exposure__cells__cpg__l2,0.0,-0.09195780399274046,0.09523809523809523,0.453,2000
+elastic net minus L2,exposure__cells__cpg__enet,exposure__cells__cpg__l2,0.04705882352941171,0.011111111111111072,0.0930414244186045,0.985,2000
+random forest minus L2,exposure__cells__cpg__rf,exposure__cells__cpg__l2,0.02352941176470591,-0.0337078651685393,0.07955681818181816,0.739,2000
+days: methylation (cells adjusted) minus cells and smoking only,days__cells__cpg__ridge,days__covariates__covariates__ridge,0.4060418196455779,0.05932241775113382,0.7091977566755953,0.992,2000
+days: unadjusted minus cells adjusted,days__none__cpg__ridge,days__cells__cpg__ridge,-0.27049130463024407,-0.5396777318889869,-0.007828084929711102,0.0225,2000

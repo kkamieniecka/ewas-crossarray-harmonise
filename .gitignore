@@ -60,3 +60,5 @@ results/**/*.log
 # stage 12: resume checkpoints and lock directories
 results/**/ml_strengthened/checkpoints/
 results/**/ml_strengthened/logs/lock_*
+results/**/ml_clozapine/checkpoints/
+results/**/ml_clozapine/logs/lock_*

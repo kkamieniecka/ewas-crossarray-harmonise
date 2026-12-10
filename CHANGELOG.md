@@ -4,6 +4,21 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [semantic versioning](https://semver.org/).
 
+## Machine learning on the clozapine cohort
+
+- `bin/14_prepare_clozapine_inputs.py`, `bin/14_ml_clozapine.py`,
+  `bin/14_run_all.sh`, `bin/15_summarise_ml_clozapine.py`,
+  `results/GSE237561/ml_clozapine/`, `docs/ml-clozapine-GSE237561.md`: the
+  stage-12 design on GSE237561. No response labels are deposited, so the targets
+  are on- versus pre-clozapine within each person (primary) and days on drug.
+  Features are centred within person; cell and smoking changes regressed out
+  in-fold (and not, as a comparison); within-person permutation null.
+- Exposure: within-person AUC 0.718 (95% CI 0.589-0.833), p = 0.010 against
+  100 permutations; unadjusted 0.741; cells and smoking alone 0.600 (p = 0.18).
+  Days on clozapine is not predictable (r = 0.175, -0.092 to 0.426).
+- Chip batch cannot explain it: 35 of 36 baselines share a chip with the same
+  person's on-drug samples.
+
 ## Feature extraction and selection made defensible
 
 - `bin/12_prepare_ml_inputs.py`, `bin/12_cell_fractions.R`,

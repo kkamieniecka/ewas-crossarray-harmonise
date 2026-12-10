@@ -1,0 +1,35 @@
+{
+ "arm": "exposure__cells__cpg__rf",
+ "target": "exposure",
+ "adjust": "cells",
+ "features": "cpg",
+ "model": "rf",
+ "n_probes": 344098,
+ "n_samples": 126,
+ "n_participants": 38,
+ "metric": "within-person AUC",
+ "score_repeats": [
+  0.6588235294117647,
+  0.7176470588235294,
+  0.6470588235294118,
+  0.7411764705882353,
+  0.6941176470588235
+ ],
+ "score_mean": 0.691764705882353,
+ "score_sd": 0.03937223654278003,
+ "score_repeat_averaged": 0.7411764705882353,
+ "ci95_low": 0.6195522774327122,
+ "ci95_high": 0.8505747126436781,
+ "n_perm": 0,
+ "null_median": NaN,
+ "null_q95": NaN,
+ "p_repeat1": NaN,
+ "p_repeat_mean_conservative": NaN,
+ "kuncheva_top1000": 0.23335534988059778,
+ "convergence": {
+  "n_fits": 425,
+  "not_converged": 0
+ },
+ "seconds": 279,
+ "date": "2026-12-10"
+}
