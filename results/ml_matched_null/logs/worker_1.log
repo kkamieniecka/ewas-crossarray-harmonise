@@ -1,0 +1,36 @@
+[17:48:13] t1d_native rep 2 (fold seed 101) start
+    null: outer fold 1/5 done for 100 permutations
+    null: outer fold 2/5 done for 100 permutations
+    null: outer fold 3/5 done for 100 permutations
+    null: outer fold 4/5 done for 100 permutations
+    null: outer fold 5/5 done for 100 permutations
+[19:08:58] t1d_native rep 2 done in 4845 s
+[19:08:59] t1d_native rep 4 (fold seed 301) start
+    null: outer fold 1/5 done for 100 permutations
+    null: outer fold 2/5 done for 100 permutations
+    null: outer fold 3/5 done for 100 permutations
+    null: outer fold 4/5 done for 100 permutations
+    null: outer fold 5/5 done for 100 permutations
+[20:32:21] t1d_native rep 4 done in 5002 s
+[20:32:22] t1d_harmonised rep 2 (fold seed 101) start
+    null: outer fold 1/5 done for 100 permutations
+    null: outer fold 2/5 done for 100 permutations
+    null: outer fold 3/5 done for 100 permutations
+    null: outer fold 4/5 done for 100 permutations
+    null: outer fold 5/5 done for 100 permutations
+[21:18:31] t1d_harmonised rep 2 done in 2770 s
+[21:18:32] t1d_harmonised rep 4 (fold seed 301) start
+    null: outer fold 1/5 done for 100 permutations
+    null: outer fold 2/5 done for 100 permutations
+    null: outer fold 3/5 done for 100 permutations
+    null: outer fold 4/5 done for 100 permutations
+    null: outer fold 5/5 done for 100 permutations
+[22:08:11] t1d_harmonised rep 4 done in 2979 s
+[22:08:12] clz_exposure rep 2 (fold seed 101) start
+[22:41:57] clz_exposure rep 2 done in 2025 s
+[22:41:58] clz_exposure rep 4 (fold seed 301) start
+[23:14:18] clz_exposure rep 4 done in 1940 s
+[23:14:18] clz_days rep 2 (fold seed 101) start
+[23:40:08] clz_days rep 2 done in 1549 s
+[23:40:08] clz_days rep 4 (fold seed 301) start
+[00:08:55] clz_days rep 4 done in 1727 s

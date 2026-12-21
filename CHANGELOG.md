@@ -4,6 +4,19 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [semantic versioning](https://semver.org/).
 
+## Matched five-repetition permutation null
+
+- `bin/16_matched_null.py`, `bin/16_run_matched.sh`,
+  `bin/17_summarise_matched_null.py`, `results/ml_matched_null/`,
+  `docs/ml-matched-permutation-null.md`: every permutation of the four primary
+  arms run through all five cross-validation repetitions, so the
+  five-repetition mean is tested against a null of the same statistic.
+- Matched p: GSE237561 exposure 0.010, duration 0.099 (first repetition 0.020);
+  GSE142512 native 0.020, harmonised 0.030 (first repetition 0.050 and 0.119).
+- `pkg/patches/crossarrayEWAS_1.0.1.patch`: the corrected region null
+  (permuted segments restricted to co-methylation clusters) as a patch release
+  of crossarrayEWAS 1.0.0.
+
 ## Machine learning on the clozapine cohort
 
 - `bin/14_prepare_clozapine_inputs.py`, `bin/14_ml_clozapine.py`,
