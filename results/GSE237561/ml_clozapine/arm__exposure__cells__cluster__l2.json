@@ -1,0 +1,35 @@
+{
+ "arm": "exposure__cells__cluster__l2",
+ "target": "exposure",
+ "adjust": "cells",
+ "features": "cluster",
+ "model": "l2",
+ "n_probes": 344098,
+ "n_samples": 126,
+ "n_participants": 38,
+ "metric": "within-person AUC",
+ "score_repeats": [
+  0.7529411764705882,
+  0.7176470588235294,
+  0.6470588235294118,
+  0.6588235294117647,
+  0.6941176470588235
+ ],
+ "score_mean": 0.6941176470588235,
+ "score_sd": 0.043226289578526665,
+ "score_repeat_averaged": 0.7176470588235294,
+ "ci95_low": 0.6,
+ "ci95_high": 0.8261014492753622,
+ "n_perm": 20,
+ "null_median": 0.4647058823529412,
+ "null_q95": 0.5770588235294117,
+ "p_repeat1": 0.047619047619047616,
+ "p_repeat_mean_conservative": 0.047619047619047616,
+ "kuncheva_top1000": NaN,
+ "convergence": {
+  "n_fits": 6125,
+  "not_converged": 0
+ },
+ "seconds": 310,
+ "date": "2026-12-10"
+}

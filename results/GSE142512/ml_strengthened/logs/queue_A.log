@@ -1,0 +1,37 @@
+[    37s] native|cpg|l2: 211 samples, 90 participants, 650965 probes
+[   111s]   repeat 1: participant AUC 0.636
+[   200s]   repeat 2: participant AUC 0.648
+[   316s]   repeat 3: participant AUC 0.619
+[   422s]   repeat 4: participant AUC 0.697
+[   532s]   repeat 5: participant AUC 0.678
+{"arm": "native|cpg|l2", "panel": "native", "features": "cpg", "model": "l2", "n_probes": 650965, "n_participants": 90, "auc_repeats": [0.6355555555555555, 0.6483950617283951, 0.6187654320987654, 0.697283950617284, 0.6780246913580247], "auc_mean": 0.6556049382716049, "auc_sd": 0.03182331959699098, "auc_repeat_averaged": 0.6750617283950617, "n_perm": 0, "null_median": NaN, "null_q95": NaN, "p_permutation": NaN, "kuncheva_top1000": 0.23141932104036372, "convergence": {"n_fits": 1225, "not_converged": 0}, "seconds": 532}
+[     2s] native|cpg|enet: 211 samples, 90 participants, 650965 probes
+Terminated
+[     3s] native|cluster|l2: 211 samples, 90 participants, 650965 probes
+[   102s]   repeat 1: participant AUC 0.597
+[   207s]   repeat 2: participant AUC 0.635
+[   313s]   repeat 3: participant AUC 0.610
+[   424s]   repeat 4: participant AUC 0.655
+[   542s]   repeat 5: participant AUC 0.678
+{"arm": "native|cluster|l2", "panel": "native", "features": "cluster", "model": "l2", "n_probes": 650965, "n_participants": 90, "auc_repeats": [0.5965432098765432, 0.6350617283950617, 0.6103703703703703, 0.6553086419753087, 0.6780246913580247], "auc_mean": 0.6350617283950617, "auc_sd": 0.03297382721965962, "auc_repeat_averaged": 0.6632098765432098, "n_perm": 0, "null_median": NaN, "null_q95": NaN, "p_permutation": NaN, "kuncheva_top1000": NaN, "convergence": {"n_fits": 1225, "not_converged": 0}, "seconds": 542}
+[     2s] native_random_half|cpg|l2: 211 samples, 90 participants, 323894 probes
+[    60s]   repeat 1: participant AUC 0.687
+[   117s]   repeat 2: participant AUC 0.673
+[   178s]   repeat 3: participant AUC 0.617
+[   241s]   repeat 4: participant AUC 0.721
+[   297s]   repeat 5: participant AUC 0.729
+{"arm": "native_random_half|cpg|l2", "panel": "native_random_half", "features": "cpg", "model": "l2", "n_probes": 323894, "n_participants": 90, "auc_repeats": [0.6874074074074074, 0.6730864197530865, 0.6167901234567901, 0.7214814814814815, 0.7288888888888889], "auc_mean": 0.685530864197531, "auc_sd": 0.04487772342089291, "auc_repeat_averaged": 0.7175308641975309, "n_perm": 0, "null_median": NaN, "null_q95": NaN, "p_permutation": NaN, "kuncheva_top1000": 0.26537523090136905, "convergence": {"n_fits": 1225, "not_converged": 0}, "seconds": 297}
+[     2s] native|cpg|rf: 211 samples, 90 participants, 650965 probes
+[   168s]   repeat 1: participant AUC 0.502
+[   334s]   repeat 2: participant AUC 0.593
+[   492s]   repeat 3: participant AUC 0.600
+[   659s]   repeat 4: participant AUC 0.617
+[   838s]   repeat 5: participant AUC 0.579
+{"arm": "native|cpg|rf", "panel": "native", "features": "cpg", "model": "rf", "n_probes": 650965, "n_participants": 90, "auc_repeats": [0.5017283950617284, 0.5925925925925926, 0.6, 0.6172839506172839, 0.5787654320987654], "auc_mean": 0.5780740740740741, "auc_sd": 0.04488342875157249, "auc_repeat_averaged": 0.5950617283950618, "n_perm": 0, "null_median": NaN, "null_q95": NaN, "p_permutation": NaN, "kuncheva_top1000": 0.23141932104036372, "convergence": {"n_fits": 425, "not_converged": 0}, "seconds": 838}
+pass done: primary 0 / secondary 0 permutations
+[     3s] native|cpg|l2: 211 samples, 90 participants, 650965 probes
+[     3s]   repeat 1: participant AUC 0.636
+[     3s]   repeat 2: participant AUC 0.648
+[     3s]   repeat 3: participant AUC 0.619
+[     3s]   repeat 4: participant AUC 0.697
+[     3s]   repeat 5: participant AUC 0.678

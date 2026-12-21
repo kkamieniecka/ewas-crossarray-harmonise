@@ -1,0 +1,140 @@
+{
+ "arm": "native|cpg|rf",
+ "panel": "native",
+ "features": "cpg",
+ "model": "rf",
+ "n_probes": 650965,
+ "n_participants": 90,
+ "auc_repeats": [
+  0.5017283950617284,
+  0.5925925925925926,
+  0.6,
+  0.6172839506172839,
+  0.5787654320987654
+ ],
+ "auc_mean": 0.5780740740740741,
+ "auc_sd": 0.04488342875157249,
+ "auc_repeat_averaged": 0.5950617283950618,
+ "n_perm": 0,
+ "null_median": NaN,
+ "null_q95": NaN,
+ "p_permutation": NaN,
+ "kuncheva_top1000": 0.23141932104036372,
+ "chosen": [
+  [
+   {
+    "k": 5000,
+    "C": null
+   },
+   {
+    "k": 1000,
+    "C": null
+   },
+   {
+    "k": 1000,
+    "C": null
+   },
+   {
+    "k": 500,
+    "C": null
+   },
+   {
+    "k": 5000,
+    "C": null
+   }
+  ],
+  [
+   {
+    "k": 100,
+    "C": null
+   },
+   {
+    "k": 500,
+    "C": null
+   },
+   {
+    "k": 1000,
+    "C": null
+   },
+   {
+    "k": 100,
+    "C": null
+   },
+   {
+    "k": 1000,
+    "C": null
+   }
+  ],
+  [
+   {
+    "k": 500,
+    "C": null
+   },
+   {
+    "k": 100,
+    "C": null
+   },
+   {
+    "k": 500,
+    "C": null
+   },
+   {
+    "k": 100,
+    "C": null
+   },
+   {
+    "k": 1000,
+    "C": null
+   }
+  ],
+  [
+   {
+    "k": 1000,
+    "C": null
+   },
+   {
+    "k": 1000,
+    "C": null
+   },
+   {
+    "k": 5000,
+    "C": null
+   },
+   {
+    "k": 500,
+    "C": null
+   },
+   {
+    "k": 500,
+    "C": null
+   }
+  ],
+  [
+   {
+    "k": 5000,
+    "C": null
+   },
+   {
+    "k": 100,
+    "C": null
+   },
+   {
+    "k": 100,
+    "C": null
+   },
+   {
+    "k": 1000,
+    "C": null
+   },
+   {
+    "k": 100,
+    "C": null
+   }
+  ]
+ ],
+ "convergence": {
+  "n_fits": 425,
+  "not_converged": 0
+ },
+ "seconds": 838
+}

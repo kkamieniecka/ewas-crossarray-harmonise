@@ -56,3 +56,12 @@ results/**/mval_dims.json
 results/GSE142512/native_epic/
 results/**/*.log
 !results/**/logs/*.log
+
+# stage 12: resume checkpoints and lock directories
+results/**/ml_strengthened/checkpoints/
+results/**/ml_strengthened/logs/lock_*
+results/**/ml_clozapine/checkpoints/
+results/**/ml_clozapine/logs/lock_*
+
+# matched five-repetition permutation null: resume checkpoints and lock directories
+results/ml_matched_null/checkpoints/

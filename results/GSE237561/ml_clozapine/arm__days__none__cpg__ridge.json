@@ -1,0 +1,35 @@
+{
+ "arm": "days__none__cpg__ridge",
+ "target": "days",
+ "adjust": "none",
+ "features": "cpg",
+ "model": "ridge",
+ "n_probes": 344098,
+ "n_samples": 126,
+ "n_participants": 38,
+ "metric": "within-person r",
+ "score_repeats": [
+  -0.07079164338967446,
+  -0.17334828811859238,
+  -0.005383733211344653,
+  -0.0676019906380453,
+  0.005775907965513655
+ ],
+ "score_mean": -0.062269949478428635,
+ "score_sd": 0.07124908343545633,
+ "score_repeat_averaged": -0.09508131024771409,
+ "ci95_low": -0.31804215355451726,
+ "ci95_high": 0.142564259221666,
+ "n_perm": 20,
+ "null_median": -0.04756464342724293,
+ "null_q95": 0.1697413563834091,
+ "p_repeat1": 0.6190476190476191,
+ "p_repeat_mean_conservative": 0.5714285714285714,
+ "kuncheva_top1000": 0.254807693584146,
+ "convergence": {
+  "n_fits": 0,
+  "not_converged": 0
+ },
+ "seconds": 378,
+ "date": "2026-12-10"
+}

@@ -1,0 +1,43 @@
+[     1s] days__cells__cpg__ridge: 126 samples, 38 participants, 344098 probes
+[    30s]   repeat 1: 0.317
+[    60s]   repeat 2: 0.109
+[    88s]   repeat 3: 0.066
+[   114s]   repeat 4: 0.063
+[   139s]   repeat 5: 0.063
+{"arm": "days__cells__cpg__ridge", "target": "days", "adjust": "cells", "features": "cpg", "model": "ridge", "n_probes": 344098, "n_samples": 126, "n_participants": 38, "metric": "within-person r", "score_mean": 0.12348299064957147, "score_sd": 0.10967957955109622, "score_repeat_averaged": 0.17540999438253, "ci95_low": -0.09176611611200154, "ci95_high": 0.42581213215894725, "n_perm": 100, "null_median": -5.751420166096434e-05, "null_q95": 0.20810984768321952, "p_repeat1": 0.019801980198019802, "p_repeat_mean_conservative": 0.1782178217821782, "kuncheva_top1000": 0.2426557114488183, "convergence": {"n_fits": 0, "not_converged": 0}, "seconds": 1853, "date": "2026-12-10"}
+[     1s] exposure__none__cpg__l2: 126 samples, 38 participants, 344098 probes
+[    22s]   repeat 1: 0.753
+[    38s]   repeat 2: 0.718
+[    54s]   repeat 3: 0.765
+[    72s]   repeat 4: 0.741
+[    90s]   repeat 5: 0.706
+{"arm": "exposure__none__cpg__l2", "target": "exposure", "adjust": "none", "features": "cpg", "model": "l2", "n_probes": 344098, "n_samples": 126, "n_participants": 38, "metric": "within-person AUC", "score_mean": 0.7364705882352942, "score_sd": 0.024395813356856113, "score_repeat_averaged": 0.7411764705882353, "ci95_low": 0.6309319960861056, "ci95_high": 0.8470780051150893, "n_perm": 100, "null_median": 0.49411764705882355, "null_q95": 0.6, "p_repeat1": 0.009900990099009901, "p_repeat_mean_conservative": 0.009900990099009901, "kuncheva_top1000": 0.27849987993712194, "convergence": {"n_fits": 25725, "not_converged": 0}, "seconds": 1829, "date": "2026-12-10"}
+[     1s] days__none__cpg__ridge: 126 samples, 38 participants, 344098 probes
+[    16s]   repeat 1: -0.071
+[    32s]   repeat 2: -0.173
+[    46s]   repeat 3: -0.005
+[    62s]   repeat 4: -0.068
+[    79s]   repeat 5: 0.006
+{"arm": "days__none__cpg__ridge", "target": "days", "adjust": "none", "features": "cpg", "model": "ridge", "n_probes": 344098, "n_samples": 126, "n_participants": 38, "metric": "within-person r", "score_mean": -0.062269949478428635, "score_sd": 0.07124908343545633, "score_repeat_averaged": -0.09508131024771409, "ci95_low": -0.31804215355451726, "ci95_high": 0.142564259221666, "n_perm": 20, "null_median": -0.04756464342724293, "null_q95": 0.1697413563834091, "p_repeat1": 0.6190476190476191, "p_repeat_mean_conservative": 0.5714285714285714, "kuncheva_top1000": 0.254807693584146, "convergence": {"n_fits": 0, "not_converged": 0}, "seconds": 378, "date": "2026-12-10"}
+[     1s] exposure__cells__cpg__rf: 126 samples, 38 participants, 344098 probes
+[    51s]   repeat 1: 0.659
+[   105s]   repeat 2: 0.718
+[   162s]   repeat 3: 0.647
+[   219s]   repeat 4: 0.741
+[   276s]   repeat 5: 0.694
+{"arm": "exposure__cells__cpg__rf", "target": "exposure", "adjust": "cells", "features": "cpg", "model": "rf", "n_probes": 344098, "n_samples": 126, "n_participants": 38, "metric": "within-person AUC", "score_mean": 0.691764705882353, "score_sd": 0.03937223654278003, "score_repeat_averaged": 0.7411764705882353, "ci95_low": 0.6195522774327122, "ci95_high": 0.8505747126436781, "n_perm": 0, "null_median": NaN, "null_q95": NaN, "p_repeat1": NaN, "p_repeat_mean_conservative": NaN, "kuncheva_top1000": 0.23335534988059778, "convergence": {"n_fits": 425, "not_converged": 0}, "seconds": 279, "date": "2026-12-10"}
+[     1s] exposure__covariates__covariates__l2: 126 samples, 38 participants, 344098 probes
+[     1s]   repeat 1: 0.565
+[     1s]   repeat 2: 0.471
+[     2s]   repeat 3: 0.635
+[     2s]   repeat 4: 0.635
+[     2s]   repeat 5: 0.612
+{"arm": "exposure__covariates__covariates__l2", "target": "exposure", "adjust": "covariates only", "features": "covariates", "model": "l2", "n_probes": 0, "n_samples": 126, "n_participants": 38, "metric": "within-person AUC", "score_mean": 0.5835294117647059, "score_sd": 0.06940179390001235, "score_repeat_averaged": 0.6, "ci95_low": 0.45569620253164556, "ci95_high": 0.740751633986928, "n_perm": 100, "null_median": 0.5058823529411764, "null_q95": 0.6476470588235294, "p_repeat1": 0.2871287128712871, "p_repeat_mean_conservative": 0.1782178217821782, "kuncheva_top1000": NaN, "convergence": {"n_fits": 6825, "not_converged": 0}, "seconds": 15, "date": "2026-12-10"}
+[     1s] days__covariates__covariates__ridge: 126 samples, 38 participants, 344098 probes
+[     1s]   repeat 1: -0.186
+[     1s]   repeat 2: -0.276
+[     1s]   repeat 3: 0.057
+[     1s]   repeat 4: -0.064
+[     1s]   repeat 5: -0.069
+{"arm": "days__covariates__covariates__ridge", "target": "days", "adjust": "covariates only", "features": "covariates", "model": "ridge", "n_probes": 0, "n_samples": 126, "n_participants": 38, "metric": "within-person r", "score_mean": -0.1077270584438805, "score_sd": 0.12729708062746542, "score_repeat_averaged": -0.2306318252630479, "ci95_low": -0.36916619881767815, "ci95_high": -0.05053752904077836, "n_perm": 100, "null_median": -0.008461862816244886, "null_q95": 0.21263339549210192, "p_repeat1": 0.9207920792079208, "p_repeat_mean_conservative": 0.8118811881188119, "kuncheva_top1000": NaN, "convergence": {"n_fits": 0, "not_converged": 0}, "seconds": 12, "date": "2026-12-10"}
+all arms done

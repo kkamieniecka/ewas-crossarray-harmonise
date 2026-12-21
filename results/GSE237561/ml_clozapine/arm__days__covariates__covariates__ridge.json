@@ -1,0 +1,35 @@
+{
+ "arm": "days__covariates__covariates__ridge",
+ "target": "days",
+ "adjust": "covariates only",
+ "features": "covariates",
+ "model": "ridge",
+ "n_probes": 0,
+ "n_samples": 126,
+ "n_participants": 38,
+ "metric": "within-person r",
+ "score_repeats": [
+  -0.18648322833399764,
+  -0.27572924648835123,
+  0.056511693998684324,
+  -0.06403754250065995,
+  -0.06889696889507811
+ ],
+ "score_mean": -0.1077270584438805,
+ "score_sd": 0.12729708062746542,
+ "score_repeat_averaged": -0.2306318252630479,
+ "ci95_low": -0.36916619881767815,
+ "ci95_high": -0.05053752904077836,
+ "n_perm": 100,
+ "null_median": -0.008461862816244886,
+ "null_q95": 0.21263339549210192,
+ "p_repeat1": 0.9207920792079208,
+ "p_repeat_mean_conservative": 0.8118811881188119,
+ "kuncheva_top1000": NaN,
+ "convergence": {
+  "n_fits": 0,
+  "not_converged": 0
+ },
+ "seconds": 12,
+ "date": "2026-12-10"
+}
